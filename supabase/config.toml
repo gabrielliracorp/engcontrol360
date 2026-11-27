@@ -1,0 +1,4 @@
+project_id = "vrltylweaoesrokktjho"
+
+[functions.entrar-planeja]
+verify_jwt = false
